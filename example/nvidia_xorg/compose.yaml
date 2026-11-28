@@ -1,0 +1,26 @@
+services:
+  android:
+    build: .
+    image: docker-android-nvidia-xorg:local
+    environment:
+      EMULATOR_DEVICE: Samsung Galaxy S10
+      EMULATOR_GPU: host
+      EMULATOR_ADDITIONAL_ARGS: -no-snapshot -no-audio
+      USER_BEHAVIOR_ANALYTICS: "false"
+      WEB_VNC: "true"
+    devices:
+      - /dev/kvm:/dev/kvm
+    ports:
+      - "127.0.0.1:${ANDROID_NVIDIA_WEB_PORT:-6080}:6080"
+    shm_size: 512m
+    init: true
+    tmpfs:
+      - /tmp:mode=1777,exec
+    stop_grace_period: 30s
+    volumes:
+      - android-data:/home/androidusr/emulator
+      - android-profile:/home/androidusr/.android
+
+volumes:
+  android-data:
+  android-profile:

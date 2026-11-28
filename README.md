@@ -125,6 +125,8 @@ Using Nvidia GPU
 
 **Note:** With `EMULATOR_GPU=host` on NVIDIA, the emulator renders on the GPU and runs headless, but its screen is black. Android works normally, so ADB, Appium and tests are unaffected. However, Some of Android's screen-composition shaders fail to compile on that path, so every captured frame is black. This affects noVNC, scrcpy, `screencap`, `screenrecord` and Appium screenshots.
 
+For an opt-in NVIDIA setup with visible noVNC output on Ubuntu x86-64, see the [headless NVIDIA Xorg example](example/nvidia_xorg/README.md). This requires the host NVIDIA Xorg driver modules.
+
 Persisting data
 -----------
 
