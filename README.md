@@ -214,7 +214,7 @@ Genymotion
 ----------
 
 <p align="center">
-  <img id="geny" src="./images/logo_genymotion_and_dockerandroid.png" />
+  <img id="geny" src="./images/logo_genymotion_and_dockerandroid.png" width="300"/>
 </p>
 
 For you who do not have ressources to maintain the simulator or to buy machines or need different device profiles, you can give a try by using [Genymotion SAAS](https://cloud.geny.io/). Docker-Android is [integrated with Genymotion](https://www.genymotion.com/blog/partner_tag/docker/) on different cloud services, e.g. Genymotion SAAS, AWS, GCP, Alibaba Cloud. Please follow [this document](./documentations/THIRD_PARTY_GENYMOTION.md) for more detail.
