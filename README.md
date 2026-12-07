@@ -7,8 +7,8 @@
 
 Docker-Android is a docker image built to be used for everything related to Android. It can be used for Application development and testing (native, web and hybrid-app).
 
-Sponsors
---------
+Gold Sponsors
+-------------
 
 <p align="center">
   <a href="https://www.webshare.io/?referral_code=0f7q99htymgf">
@@ -279,6 +279,17 @@ List pro-version images:
 |-|-|-|budtmo2/docker-android-pro:selenium|budtmo2/docker-android-pro:selenium_<release_version>|
 
 This [document](./documentations/DOCKER-ANDROID-PRO.md) contains detail information about how to use docker-android-pro.
+
+Bronze Sponsors
+---------------
+
+<p align="center">
+  <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=docker_android_github_sponsorship">
+    <img src="./images/sponsor_byteful.png" alt="Byteful" width="400">
+  </a>
+</p>
+
+[Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=docker_android_github_sponsorship) supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. **Use code DOCKERANDROID10: 10% off residential proxies.**
 
 LICENSE
 -------
