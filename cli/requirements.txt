@@ -4,6 +4,6 @@ coverage==7.18.0
 mock==5.2.0
 pytest==9.2.0
 pytest-cov==7.1.0
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 requests==2.34.2
 setuptools==84.2.1
